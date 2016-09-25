@@ -1,0 +1,7 @@
+# Welcome to ExoBot And DriftinBot's SemiOfficial Wiki
+Hello and welcome to or "unofficial" wiki this wiki is ONLY here to fill you in on commands and info on the bots
+
+## Whom Created Exo and Driftin
+**`Deboss`** is the first Developer and Owner of Exo and Driftin **Cat** is the one whom brought them to light
+## What Exo and Driftin Built for?
+ExoBot was originally built for Deboss's clan named "ExoClan" and mad a bot nammed ExoBot after a while he left ExoClan and was left with ExoBot it was a dead project for a while till Deboss finally decided to get more work with the bot he had made ExoBot a thing again and started development on the bot again after about a month or so Deboss ran to a point where he didnt know what to add or do as seeing his bot was made in Discord.js V8 well discord.js updated to v9 witch was all rewritten and "unknown" so he had pretty much lost hope in discord bots after he had so much done with the bot and didnt want to relearn and write ExoBot after a bit he had started talking to Cat another bot developer(Flamingo) witch deboss had "helped" with had happliy agreed to rewrite ExoBot and Driftin and run them on their server((DriftinBot was build for Driftin.io Official Server))
